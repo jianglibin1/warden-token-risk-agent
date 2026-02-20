@@ -1,0 +1,26 @@
+{
+  "name": "warden-token-risk-agent",
+  "version": "1.0.0",
+  "description": "Token Risk Analysis agent for Warden Protocol - pure data-driven risk reports using DexScreener and GoPlus APIs",
+  "private": true,
+  "type": "module",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "npx @langchain/langgraph-cli dev",
+    "build": "tsc -p tsconfig.json",
+    "test": "tsx src/test.ts"
+  },
+  "dependencies": {
+    "tslib": "~2.8",
+    "@langchain/core": "^0.3.78",
+    "@langchain/langgraph": "^0.4.9",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.6",
+    "@types/node": "~20",
+    "typescript": "~5.7"
+  }
+}
